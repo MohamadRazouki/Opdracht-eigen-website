@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="nl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact &amp; FAQ – NextRep</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <nav>
+        <img src="images/logo-positief.svg" alt="NextRep logo">
+
+        <input type="checkbox" id="hamburger">
+        <label for="hamburger" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <div class="slideout">
+            <ul>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="hoe-het-werkt.html">Hoe het werkt</a></li>
+                <li><a href="index.html#voor-wie">Voor wie</a></li>
+                <li><a href="contact.html#faq">FAQ</a></li>
+                <li><a href="contact.html" class="actief">Contact</a></li>
+            </ul>
+            <a class="btn" href="#">Download de app</a>
+        </div>
+    </nav>
+
+    <header class="pagina-hero">
+        <p>Contact</p>
+        <h1>Vragen? We helpen je graag</h1>
+        <p>Bekijk eerst de veelgestelde vragen of stuur ons een bericht via het formulier.</p>
+    </header>
+
+    <section class="contact">
+        <form class="formulier" action="#" method="post">
+            <h2>Stuur ons een bericht</h2>
+
+            <div class="naam-rij">
+                <div class="veld">
+                    <label for="voornaam">Voornaam</label>
+                    <input type="text" id="voornaam" name="voornaam" placeholder="Je voornaam" required>
+                </div>
+                <div class="veld">
+                    <label for="achternaam">Achternaam</label>
+                    <input type="text" id="achternaam" name="achternaam" placeholder="Je achternaam" required>
+                </div>
+            </div>
+
+            <div class="veld">
+                <label for="email">E-mailadres</label>
+                <input type="email" id="email" name="email" placeholder="naam@voorbeeld.be" required>
+            </div>
+
+            <div class="veld">
+                <label for="onderwerp">Onderwerp</label>
+                <select id="onderwerp" name="onderwerp" required>
+                    <option value="">Kies een onderwerp</option>
+                    <option value="vraag">Vraag over de app</option>
+                    <option value="probleem">Probleem melden</option>
+                    <option value="feedback">Feedback</option>
+                    <option value="anders">Iets anders</option>
+                </select>
+            </div>
+
+            <div class="veld">
+                <label for="bericht">Bericht</label>
+                <textarea id="bericht" name="bericht" placeholder="Typ hier je bericht…" required></textarea>
+            </div>
+
+            <label class="akkoord">
+                <input type="checkbox" name="privacy" required>
+                Ik ga akkoord met het privacybeleid
+            </label>
+
+            <button type="submit" class="btn">Verstuur bericht</button>
+        </form>
+
+        <aside class="andere-manieren">
+            <h2>Andere manieren</h2>
+            <dl>
+                <dt>E-mail</dt>
+                <dd>[e-mailadres support]</dd>
+                <dt>Reactietijd</dt>
+                <dd>[binnen x werkdagen]</dd>
+                <dt>Socials</dt>
+                <dd>Instagram · TikTok · YouTube</dd>
+            </dl>
+            <div class="socials">
+                <a href="#"><img src="images/social-instagram.svg" alt="Instagram"></a>
+                <a href="#"><img src="images/social-tiktok.svg" alt="TikTok"></a>
+                <a href="#"><img src="images/social-youtube.svg" alt="YouTube"></a>
+            </div>
+        </aside>
+    </section>
+
+    <section class="sectie sectie-blauw contact-faq" id="faq">
+        <p>FAQ</p>
+        <h2>Veelgestelde vragen</h2>
+
+        <input type="radio" name="categorie" id="cat-alles" checked>
+        <input type="radio" name="categorie" id="cat-starten">
+        <input type="radio" name="categorie" id="cat-trainen">
+        <input type="radio" name="categorie" id="cat-account">
+
+        <div class="categorieen">
+            <label for="cat-alles">Alles</label>
+            <label for="cat-starten">Starten</label>
+            <label for="cat-trainen">Trainen</label>
+            <label for="cat-account">Account &amp; app</label>
+        </div>
+
+        <div class="vragen">
+            <details class="vraag-starten" open>
+                <summary>Is NextRep geschikt als ik nog nooit getraind heb?</summary>
+                <p>Ja. Kies bij de start “beginner” en je krijgt een vast schema waarmee je meteen aan de slag kan.</p>
+            </details>
+            <details class="vraag-starten">
+                <summary>Kan ik mijn eigen schema gebruiken?</summary>
+                <p>Ja. Kies bij de start “ervaren” en bouw je eigen split met de oefeningen die jij wil.</p>
+            </details>
+            <details class="vraag-trainen">
+                <summary>Wat gebeurt er met mijn streak als ik een rustdag neem?</summary>
+                <p>Niets. Je streak telt per week, niet per dag. Haal je weekdoel en je streak gaat gewoon door, rustdagen tellen mee.</p>
+            </details>
+            <details class="vraag-trainen">
+                <summary>Kan ik oefeningen in mijn schema aanpassen?</summary>
+                <p>Ja. Je kan oefeningen in je schema vervangen of aanpassen naar jouw voorkeur.</p>
+            </details>
+            <details class="vraag-trainen">
+                <summary>Hoe stel ik mijn herinneringen in?</summary>
+                <p>Bij Herinneringen kies je op welke dagen en hoe laat je een melding krijgt, en welke toon die heeft.</p>
+            </details>
+            <details class="vraag-account">
+                <summary>Is NextRep gratis?</summary>
+                <p>[antwoord]</p>
+            </details>
+            <details class="vraag-account">
+                <summary>Op welke toestellen werkt NextRep?</summary>
+                <p>[antwoord]</p>
+            </details>
+            <details class="vraag-account">
+                <summary>Hoe verwijder ik mijn account?</summary>
+                <p>[antwoord]</p>
+            </details>
+        </div>
+
+        <p>Staat je vraag er niet tussen? Gebruik het contactformulier hierboven.</p>
+    </section>
+
+    <footer>
+        <h2>Klaar voor je volgende rep?</h2>
+        <p>Start vandaag en krijg nooit spijt.</p>
+        <a href="#">Download de app</a>
+        <div class="footer-merk">
+            <img src="images/logo-negatief.svg" alt="NextRep logo">
+            <p>Train smarter, keep going.<br>Je schema, logboek en voortgang in één app.</p>
+        </div>
+        <div class="footer-kolom">
+            <h4>Product</h4>
+            <a href="features.html">Features</a>
+            <a href="hoe-het-werkt.html">Hoe het werkt</a>
+            <a href="index.html#voor-wie">Voor wie</a>
+        </div>
+        <div class="footer-kolom">
+            <h4>Support</h4>
+            <a href="contact.html#faq">FAQ</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-kolom">
+            <h4>Juridisch</h4>
+            <a href="#">Privacybeleid</a>
+            <a href="#">Algemene voorwaarden</a>
+            <a href="#">Cookies</a>
+        </div>
+        <div class="footer-kolom">
+            <h4>Download de app</h4>
+            <a href="#">Download in de App Store</a>
+            <a href="#">Ontdek het op Google Play</a>
+        </div>
+        <p>© 2026 NextRep. Alle rechten voorbehouden.</p>
+    </footer>
+</body>
+
+</html>
